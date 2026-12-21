@@ -2,273 +2,984 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Sandip Kamat - Home</title>
-  <link href="https://fonts.googleapis.com/css?family=Inter:400,600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --primary: #2c3e50;
-      --accent: #1abc9c;
-      --accent2: #e67e22;
-      --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #e0f7fa 100%);
-      --card: #fff;
-      --card-accent: #f0fdfa;
-      --text: #222;
-      --shadow: 0 4px 24px rgba(44,62,80,0.07);
-      --shadow-strong: 0 8px 32px rgba(44,62,80,0.12);
-    }
-    * { box-sizing: border-box; }
-    body {
-      background: var(--bg-gradient);
-      font-family: 'Inter', Arial, sans-serif;
-      color: var(--text);
-      margin: 0;
-      min-height: 100vh;
-    }
-    header {
-      background: var(--primary);
-      color: #fff;
-      padding: 48px 0 24px 0;
-      text-align: center;
-      box-shadow: var(--shadow-strong);
-      border-radius: 0 0 24px 24px;
-    }
-    header h1 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-      letter-spacing: 1px;
-    }
-    header p {
-      font-size: 1.25rem;
-      opacity: 0.88;
-    }
-    nav {
-      background: #fff;
-      box-shadow: var(--shadow);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      border-radius: 0 0 14px 14px;
-    }
-    nav ul {
-      display: flex;
-      justify-content: center;
-      padding: 0.7rem 0;
-      list-style: none;
-      margin: 0;
-    }
-    nav ul li {
-      margin: 0 26px;
-    }
-    nav ul li a {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 1.12rem;
-      transition: color 0.2s, border-bottom 0.2s;
-      padding-bottom: 4px;
-      border-bottom: 2px solid transparent;
-      border-radius: 4px;
-    }
-    nav ul li a:hover, nav ul li a:focus {
-      color: var(--accent2);
-      border-bottom: 2px solid var(--accent2);
-      background: #f9f6f2;
-    }
-    .container {
-      max-width: 820px;
-      margin: 48px auto 0 auto;
-      padding: 0 24px;
-    }
-    .card {
-      background: var(--card-accent);
-      box-shadow: var(--shadow);
-      border-radius: 18px;
-      padding: 40px 32px;
-      margin-bottom: 36px;
-      transition: box-shadow 0.2s;
-    }
-    .card:hover {
-      box-shadow: var(--shadow-strong);
-    }
-    .profile {
-      background: var(--card);
-      box-shadow: var(--shadow-strong);
-      border: 2px solid var(--accent);
-      border-radius: 24px;
-      margin-bottom: 40px;
-      position: relative;
-      padding: 32px;
-    }
-    .profile-flex {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 28px;
-    }
-    .profile img {
-      width: 110px;
-      height: 110px;
-      max-width: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 4px solid var(--accent2);
-      background: #e0f7fa;
-      box-shadow: 0 2px 12px rgba(44,62,80,0.16);
-      transition: border-color 0.3s;
-      display: block;
-    }
-    .profile img:hover {
-      border-color: var(--accent);
-    }
-    .profile-info p {
-      font-size: 1.18rem;
-      color: #444;
-      margin: 0 0 10px 0;
-      font-weight: 500;
-    }
-    .social-links {
-      margin-top: 4px;
-      text-align: left;
-    }
-    .social-links a {
-      display: inline-block;
-      margin: 0 12px 0 0;
-      color: var(--accent2);
-      font-size: 1.28rem;
-      text-decoration: none;
-      transition: color 0.2s, transform 0.2s;
-      font-weight: 700;
-      border-radius: 6px;
-      padding: 2px 8px;
-    }
-    .social-links a:hover {
-      color: var(--accent);
-      background: #e0f7fa;
-      text-decoration: underline;
-      transform: translateY(-2px) scale(1.08);
-    }
-    .section h3 {
-      font-size: 1.38rem;
-      font-weight: 700;
-      color: var(--accent2);
-      margin-bottom: 12px;
-      letter-spacing: 0.5px;
-    }
-    .section p, .section ul {
-      font-size: 1.09rem;
-      color: #333;
-    }
-    .section ul {
-      padding-left: 26px;
-      margin-top: 10px;
-    }
-    footer {
-      text-align: center;
-      padding: 28px 0;
-      background: var(--primary);
-      color: #fff;
-      font-size: 1.08rem;
-      margin-top: 70px;
-      box-shadow: var(--shadow-strong);
-      border-radius: 0 0 18px 18px;
-      letter-spacing: 0.5px;
-    }
-    @media (max-width: 600px) {
-      .container, .card { padding: 14px; }
-      nav ul li { margin: 0 10px; }
-      .profile, .card { padding: 14px; }
-      .profile-flex {
-        flex-direction: column;
-        align-items: center;
-        gap: 12px;
-      }
-      .profile img { width: 90px; height: 90px; }
-    }
-    @media (max-width: 400px) {
-      .profile img { width: 70px; height: 70px; }
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandip Kamat — Technology. Products. Culture.</title>
+  <meta name="description" content="Sandip Kamat — Global technology executive based in California (Google, HP, Mozilla, Motorola). Writings, newspaper columns, TEDx talks, panels, product demos, and interviews." />
+  <link rel="canonical" href="https://sankam10.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sankam10.github.io/" />
+  <meta property="og:title" content="Sandip Kamat — Technology. Products. Culture." />
+  <meta property="og:description" content="Global technology executive based in California. Writings on tech, culture &amp; life, talks, demos, and interviews." />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/55769496?s=400&amp;u=1f012b754fb42fcabd46d58cb1505ab9ad96e702&amp;v=4" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:creator" content="@sankam" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Prevent theme flash before paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('sk-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+      document.documentElement.classList.add('js-ready');
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <header>
-    <h1>Sandip Kamat</h1>
-    <p>Welcome to my website</p>
-  </header>
+<body id="top">
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
-  <nav>
-    <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#writings"> Writings </a></li>
-      <li><a href="#talks">Talks</a></li>
-      <li><a href="#contact">Interviews</a></li>
-    </ul>
-  </nav>
+  <!-- Sticky Editorial Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="nav-brand" aria-label="Sandip Kamat — Back to top">
+        <span class="brand-mark" aria-hidden="true">SK</span>
+        <span>Sandip Kamat</span>
+      </a>
 
-  <div class="container">
-    <div class="card profile">
-      <div class="profile-flex">
-        <img src="https://avatars.githubusercontent.com/u/55769496?s=400&u=1f012b754fb42fcabd46d58cb1505ab9ad96e702&v=4" alt="Sandip Kamat profile photo" />
-        <div class="profile-info">
-          <p>Technology. Products. Culture.</p>
-          <div class="social-links">
-            <a href="https://www.linkedin.com/in/sandip" target="_blank">LinkedIn</a>
-            <a href="http://x.com/sankam">X</a>
-          </div>
-        </div>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="#about" id="nav-about">About</a></li>
+          <li><a href="#writings" id="nav-writings">Writings</a></li>
+          <li><a href="#talks" id="nav-talks">Talks &amp; Demos</a></li>
+          <li><a href="#interviews" id="nav-interviews">Interviews</a></li>
+          <li><a href="#contact" id="nav-contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          aria-pressed="false"
+          title="Switch light / dark theme"
+        >
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
       </div>
     </div>
 
-    <div id="about" class="card section">
-      <h3>About Me</h3>
-      <p>
-        Global Tech Exec based in California. <br> <br>
-        Google, HP, Mozilla, Motorola (Google). <br> <br>
-        Education: Masters in EE (IIT, Madras), MBA (Rady UC San Diego, California) <br> <br>
-        Writings about Tech, Culture &amp; Life. <br>
-      </p>
-    </div>
-    
-    <div id="writings" class="card section">
-      <h3> Blogs and Columns </h3>
+    <div class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
       <ul>
-        <li><a href="https://medium.com/sandip-kamats-newspaper-column" target="_blank">  Newspaper Column in India  (2021 - Present, Sakal, Marathi) </a>  <br> <br> </li>
-        <li><a href="https://sankam.medium.com/" target="_blank">  Occasional Writings on my blog (ongoing) </a>  <br> <br>  </li>
-        <li><a href="https://hacks.mozilla.org/author/skamatmozilla-com/" target="_blank">  Mozilla Blog articles (2014) </a>  <br> <br>  </li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#writings">Writings</a></li>
+        <li><a href="#talks">Talks &amp; Demos</a></li>
+        <li><a href="#interviews">Interviews</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
 
-    <div id="talks" class="card section">
-      <h3> Talks & Demos </h3>
-      <ul>
-        <li><a href="https://www.youtube.com/watch?v=D0WF5N95ddg" target="_blank">  TEDx Talk - Launching Global Products (2021, COEP) </a>  <br> <br> </li>
-        <li><a href="https://www.linkedin.com/posts/ketalg_iotisateamsport-retailpayments-softpos-activity-6984198582618775552-D8bx" target="_blank">  Panel "Retail and Payment Trends  & Innovations" (2023, Qualcomm) </a> <br> <br> </li>
-        <li><a href="https://www.linkedin.com/posts/sandip_productmarketing-ai-artificialintelligence-activity-7335668009513967616-iQFG" target="_blank"> Panel "AI in Product Management" (2025, UCSD Rady School of Management) </a> <br> <br> </li>
-        <li><a href="https://www.youtube.com/watch?v=zUXDKRK3tM4" target="_blank">  Managing Retail Inventory with AI Cameras (2023, HP) </a>  <br> <br> </li>
-        <li><a href="https://www.youtube.com/watch?v=glZyKG6jcxw" target="_blank">  HP EdgeX Foundry Use Case (2020, HP) </a>  <br> <br> </li>
-        <li><a href="https://ossna2020.sched.com/speaker/sandip_kamat.215ases0" target="_blank">  Linux Foundation Open Source Summit (2020, The Linux Foundation) </a>  <br> <br> </li>
-        <li><a href="https://www.youtube.com/watch?v=dPv3Z4ZhCQ4" target="_blank"> What's new in Firefox OS (2014, Mozilla) </a>  <br> <br> </li>
-      </ul>
-    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
 
-    <div id="interviews" class="card section">
-      <h3> Interviews </h3>
-      <ul>
-        <li><a href="https://www.youtube.com/watch?v=PUHKUTkOAcM " target="_blank">  TV Interview about career journey  (2023, DD Sahyadri, Marathi)  </a>  <br> <br> </li>
-        <li><a href="https://youtu.be/EZ5QRjlGgDA?si=lHIskllAtgQp27pN " target="_blank">  India's opportunities in the Digital age (2023, SEAP)  </a>  <br> <br> </li>
-      </ul>
-    </div>
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-kicker">California &middot; Global Tech Executive</p>
+            <h1 class="hero-name" id="hero-heading">Sandip Kamat</h1>
+            <p class="hero-tagline">Technology. Products. Culture.</p>
+            <p class="hero-summary">
+              Global technology executive based in California, with leadership experience spanning
+              <strong>Google</strong>, <strong>HP</strong>, <strong>Mozilla</strong>, and
+              <strong>Motorola</strong>. Speaker on launching global products and AI, and columnist
+              writing about technology, culture, and life.
+            </p>
+            <div class="hero-actions">
+              <a href="#writings" class="btn btn-primary" id="hero-cta-writings">
+                <span>Explore Writings &amp; Talks</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/sandip" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="hero-link-linkedin">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://x.com/sankam" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="hero-link-x">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+                <span>@sankam</span>
+              </a>
+            </div>
+          </div>
 
-    <div id="contact" class="card section">
-      <h3>Contact</h3>
-      <p> Follow me on X at <a href="http://www.X.com/@sankam">@sankam</a> </p>
+          <figure class="portrait-figure">
+            <div class="portrait-frame">
+              <img
+                src="https://avatars.githubusercontent.com/u/55769496?s=400&amp;u=1f012b754fb42fcabd46d58cb1505ab9ad96e702&amp;v=4"
+                alt="Portrait of Sandip Kamat"
+                width="400"
+                height="400"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </div>
+            <figcaption class="portrait-caption">
+              <span class="portrait-caption-loc">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                California
+              </span>
+              <span class="portrait-caption-meta">IITM &middot; UCSD Rady</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Career & Academic Strip -->
+        <div class="credentials-strip" aria-label="Career and academic background">
+          <div class="cred-group">
+            <span class="cred-label">Experience</span>
+            <ul class="org-list">
+              <li>Google</li>
+              <li>HP</li>
+              <li>Mozilla</li>
+              <li>Motorola (Google)</li>
+            </ul>
+          </div>
+          <div class="edu-inline">
+            <span>M.S. EE, IIT Madras</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>MBA, UC San Diego Rady</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 — About -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-grid">
+          <div class="section-label">
+            <span class="section-index">01 / PROFILE</span>
+            <h2 class="section-title" id="about-heading">About</h2>
+            <p class="section-desc">Building global products at the intersection of engineering, strategy, and culture.</p>
+          </div>
+
+          <div class="section-content reveal">
+            <p class="about-lead">
+              A California-based global technology executive with roots in electrical engineering and
+              business leadership—sharing perspectives on technology, products, culture, and life
+              through speaking, columns, and essays.
+            </p>
+
+            <div class="about-columns">
+              <div class="info-panel">
+                <h3 class="info-panel-label">Organizations</h3>
+                <ul class="info-list">
+                  <li>
+                    <span class="info-primary">Google</span>
+                    <span class="info-secondary">Global technology &amp; product leadership</span>
+                  </li>
+                  <li>
+                    <span class="info-primary">HP</span>
+                    <span class="info-secondary">Edge computing, retail AI &amp; global products</span>
+                  </li>
+                  <li>
+                    <span class="info-primary">Mozilla</span>
+                    <span class="info-secondary">Open web &amp; Firefox OS ecosystems</span>
+                  </li>
+                  <li>
+                    <span class="info-primary">Motorola (Google)</span>
+                    <span class="info-secondary">Mobile hardware &amp; platform innovation</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="info-panel">
+                <h3 class="info-panel-label">Education &amp; Voice</h3>
+                <ul class="info-list">
+                  <li>
+                    <span class="info-primary">Master of Science, Electrical Engineering</span>
+                    <span class="info-secondary">Indian Institute of Technology (IIT), Madras</span>
+                  </li>
+                  <li>
+                    <span class="info-primary">Master of Business Administration (MBA)</span>
+                    <span class="info-secondary">Rady School of Management, UC San Diego, California</span>
+                  </li>
+                  <li>
+                    <span class="info-primary">Columnist &amp; Speaker</span>
+                    <span class="info-secondary">Writing in English &amp; Marathi on tech, culture, and life</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="pillars-row" aria-label="Core themes">
+              <div class="pillar-item">
+                <span class="pillar-num">01</span>
+                <h3 class="pillar-title">Technology</h3>
+                <p class="pillar-text">Edge AI, open source ecosystems, and emerging digital platforms.</p>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">02</span>
+                <h3 class="pillar-title">Products</h3>
+                <p class="pillar-text">Launching and scaling global products across diverse markets.</p>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">03</span>
+                <h3 class="pillar-title">Culture</h3>
+                <p class="pillar-text">Reflections on leadership, society, and life across continents.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 — Writings -->
+    <section class="section" id="writings" aria-labelledby="writings-heading">
+      <div class="container">
+        <div class="section-grid">
+          <div class="section-label">
+            <span class="section-index">02 / PUBLICATIONS</span>
+            <h2 class="section-title" id="writings-heading">Blogs &amp; Columns</h2>
+            <p class="section-desc">Ongoing newspaper columns, personal essays, and technical archives.</p>
+          </div>
+
+          <div class="section-content reveal">
+            <div class="writings-stack">
+              <a
+                href="https://medium.com/sandip-kamats-newspaper-column"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="writing-card is-featured"
+                id="writing-sakal"
+              >
+                <div>
+                  <div class="writing-meta">
+                    <span class="meta-tag">Newspaper Column</span>
+                    <span class="meta-tag meta-tag--secondary">Marathi</span>
+                    <span>2021 &ndash; Present &middot; Sakal (India)</span>
+                  </div>
+                  <h3 class="writing-title">Newspaper Column in India</h3>
+                  <p class="writing-desc">
+                    Regular Marathi column published in <em>Sakal</em>, exploring technology shifts,
+                    global trends, culture, and everyday life—archived on Medium.
+                  </p>
+                </div>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M7 7h10v10"/>
+                  </svg>
+                </span>
+              </a>
+
+              <a
+                href="https://sankam.medium.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="writing-card"
+                id="writing-blog"
+              >
+                <div>
+                  <div class="writing-meta">
+                    <span class="meta-tag meta-tag--neutral">Blog</span>
+                    <span>Ongoing &middot; Medium</span>
+                  </div>
+                  <h3 class="writing-title">Occasional Writings on My Blog</h3>
+                  <p class="writing-desc">
+                    Essays and reflections on product strategy, technology leadership, culture, and life.
+                  </p>
+                </div>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M7 7h10v10"/>
+                  </svg>
+                </span>
+              </a>
+
+              <a
+                href="https://hacks.mozilla.org/author/skamatmozilla-com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="writing-card"
+                id="writing-mozilla"
+              >
+                <div>
+                  <div class="writing-meta">
+                    <span class="meta-tag meta-tag--neutral">Technical Archive</span>
+                    <span>2014 &middot; Mozilla Hacks</span>
+                  </div>
+                  <h3 class="writing-title">Mozilla Blog Articles</h3>
+                  <p class="writing-desc">
+                    Published posts on Mozilla Hacks covering open web innovations and Firefox OS developer updates.
+                  </p>
+                </div>
+                <span class="arrow-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17 17 7M7 7h10v10"/>
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — Talks & Demos -->
+    <section class="section" id="talks" aria-labelledby="talks-heading">
+      <div class="container">
+        <div class="section-grid">
+          <div class="section-label">
+            <span class="section-index">03 / SPEAKING</span>
+            <h2 class="section-title" id="talks-heading">Talks &amp; Demos</h2>
+            <p class="section-desc">Keynotes, industry panels, open-source summits, and live product demonstrations.</p>
+          </div>
+
+          <div class="section-content reveal">
+            <!-- Featured TEDx Spotlight -->
+            <article class="featured-talk" aria-label="Featured Talk">
+              <button
+                type="button"
+                class="video-thumb-btn"
+                id="play-featured-tedx"
+                data-video-id="D0WF5N95ddg"
+                data-video-title="TEDx Talk — Launching Global Products (2021, COEP)"
+                data-video-url="https://www.youtube.com/watch?v=D0WF5N95ddg"
+                aria-label="Play TEDx Talk: Launching Global Products"
+              >
+                <img
+                  src="https://i.ytimg.com/vi/D0WF5N95ddg/hqdefault.jpg"
+                  alt="Video thumbnail for TEDx Talk: Launching Global Products"
+                  loading="lazy"
+                />
+                <span class="video-thumb-scrim">
+                  <span class="play-badge" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M8 5.14v14l11-7-11-7z"/>
+                    </svg>
+                  </span>
+                </span>
+                <span class="video-duration-pill">TEDx Talk &middot; 2021</span>
+              </button>
+
+              <div class="featured-talk-body">
+                <div class="writing-meta">
+                  <span class="meta-tag">Featured Keynote</span>
+                  <span>2021 &middot; COEP</span>
+                </div>
+                <h3 class="featured-talk-title">TEDx Talk &mdash; Launching Global Products</h3>
+                <p class="featured-talk-summary">
+                  Lessons from building and launching products across borders—navigating markets,
+                  teams, and cultural nuances at global scale.
+                </p>
+                <div class="inline-actions">
+                  <button
+                    type="button"
+                    class="text-action"
+                    id="watch-featured-tedx-btn"
+                    data-video-id="D0WF5N95ddg"
+                    data-video-title="TEDx Talk — Launching Global Products (2021, COEP)"
+                    data-video-url="https://www.youtube.com/watch?v=D0WF5N95ddg"
+                  >
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M8 5.14v14l11-7-11-7z"/>
+                    </svg>
+                    <span>Watch inline</span>
+                  </button>
+                  <a
+                    href="https://www.youtube.com/watch?v=D0WF5N95ddg"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-action text-action--muted"
+                    id="open-featured-tedx-yt"
+                  >
+                    <span>Open on YouTube</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7M7 7h10v10"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Interactive Filter Bar -->
+            <div class="filter-bar">
+              <div class="filter-tabs" role="tablist" aria-label="Filter talks and demos">
+                <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all" id="filter-all">
+                  All
+                </button>
+                <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="talks" id="filter-talks">
+                  Talks &amp; Panels
+                </button>
+                <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="demos" id="filter-demos">
+                  Product Demos
+                </button>
+              </div>
+              <span class="filter-count" id="talks-count" aria-live="polite">Showing 7 of 7</span>
+            </div>
+
+            <!-- Complete Talks & Demos Archive -->
+            <ul class="talk-list" id="talks-list">
+              <li class="talk-item" data-category="talks">
+                <div class="talk-row">
+                  <span class="talk-year">2025</span>
+                  <div class="talk-main">
+                    <h3 class="talk-title">
+                      <a href="https://www.linkedin.com/posts/sandip_productmarketing-ai-artificialintelligence-activity-7335668009513967616-iQFG" target="_blank" rel="noopener noreferrer">
+                        Panel &ldquo;AI in Product Management&rdquo;
+                      </a>
+                    </h3>
+                    <div class="talk-venue">
+                      <span>UCSD Rady School of Management</span>
+                      <span class="meta-tag meta-tag--neutral">Panel</span>
+                    </div>
+                  </div>
+                  <div class="talk-actions">
+                    <a
+                      href="https://www.linkedin.com/posts/sandip_productmarketing-ai-artificialintelligence-activity-7335668009513967616-iQFG"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="chip-btn"
+                      id="talk-link-2025-rady"
+                    >
+                      <span>View Post</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="talk-item" data-category="talks">
+                <div class="talk-row">
+                  <span class="talk-year">2023</span>
+                  <div class="talk-main">
+                    <h3 class="talk-title">
+                      <a href="https://www.linkedin.com/posts/ketalg_iotisateamsport-retailpayments-softpos-activity-6984198582618775552-D8bx" target="_blank" rel="noopener noreferrer">
+                        Panel &ldquo;Retail and Payment Trends &amp; Innovations&rdquo;
+                      </a>
+                    </h3>
+                    <div class="talk-venue">
+                      <span>Qualcomm</span>
+                      <span class="meta-tag meta-tag--neutral">Panel</span>
+                    </div>
+                  </div>
+                  <div class="talk-actions">
+                    <a
+                      href="https://www.linkedin.com/posts/ketalg_iotisateamsport-retailpayments-softpos-activity-6984198582618775552-D8bx"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="chip-btn"
+                      id="talk-link-2023-qualcomm"
+                    >
+                      <span>View Post</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="talk-item" data-category="demos">
+                <div class="talk-row">
+                  <span class="talk-year">2023</span>
+                  <div class="talk-main">
+                    <h3 class="talk-title">
+                      <a href="https://www.youtube.com/watch?v=zUXDKRK3tM4" target="_blank" rel="noopener noreferrer">
+                        Managing Retail Inventory with AI Cameras
+                      </a>
+                    </h3>
+                    <div class="talk-venue">
+                      <span>HP</span>
+                      <span class="meta-tag meta-tag--secondary">Demo</span>
+                    </div>
+                  </div>
+                  <div class="talk-actions">
+                    <button
+                      type="button"
+                      class="chip-btn"
+                      id="talk-play-2023-hp"
+                      data-video-id="zUXDKRK3tM4"
+                      data-video-title="Managing Retail Inventory with AI Cameras (2023, HP)"
+                      data-video-url="https://www.youtube.com/watch?v=zUXDKRK3tM4"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5.14v14l11-7-11-7z"/>
+                      </svg>
+                      <span>Watch</span>
+                    </button>
+                  </div>
+                </div>
+              </li>
+
+              <li class="talk-item" data-category="talks">
+                <div class="talk-row">
+                  <span class="talk-year">2021</span>
+                  <div class="talk-main">
+                    <h3 class="talk-title">
+                      <a href="https://www.youtube.com/watch?v=D0WF5N95ddg" target="_blank" rel="noopener noreferrer">
+                        TEDx Talk &mdash; Launching Global Products
+                      </a>
+                    </h3>
+                    <div class="talk-venue">
+                      <span>COEP</span>
+                      <span class="meta-tag">TEDx</span>
+                    </div>
+                  </div>
+                  <div class="talk-actions">
+                    <button
+                      type="button"
+                      class="chip-btn"
+                      id="talk-play-2021-tedx"
+                      data-video-id="D0WF5N95ddg"
+                      data-video-title="TEDx Talk — Launching Global Products (2021, COEP)"
+                      data-video-url="https://www.youtube.com/watch?v=D0WF5N95ddg"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5.14v14l11-7-11-7z"/>
+                      </svg>
+                      <span>Watch</span>
+                    </button>
+                  </div>
+                </div>
+              </li>
+
+              <li class="talk-item" data-category="demos">
+                <div class="talk-row">
+                  <span class="talk-year">2020</span>
+                  <div class="talk-main">
+                    <h3 class="talk-title">
+                      <a href="https://www.youtube.com/watch?v=glZyKG6jcxw" target="_blank" rel="noopener noreferrer">
+                        HP EdgeX Foundry Use Case
+                      </a>
+                    </h3>
+                    <div class="talk-venue">
+                      <span>HP</span>
+                      <span class="meta-tag meta-tag--secondary">Demo</span>
+                    </div>
+                  </div>
+                  <div class="talk-actions">
+                    <button
+                      type="button"
+                      class="chip-btn"
+                      id="talk-play-2020-edgex"
+                      data-video-id="glZyKG6jcxw"
+                      data-video-title="HP EdgeX Foundry Use Case (2020, HP)"
+                      data-video-url="https://www.youtube.com/watch?v=glZyKG6jcxw"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5.14v14l11-7-11-7z"/>
+                      </svg>
+                      <span>Watch</span>
+                    </button>
+                  </div>
+                </div>
+              </li>
+
+              <li class="talk-item" data-category="talks">
+                <div class="talk-row">
+                  <span class="talk-year">2020</span>
+                  <div class="talk-main">
+                    <h3 class="talk-title">
+                      <a href="https://ossna2020.sched.com/speaker/sandip_kamat.215ases0" target="_blank" rel="noopener noreferrer">
+                        Linux Foundation Open Source Summit
+                      </a>
+                    </h3>
+                    <div class="talk-venue">
+                      <span>The Linux Foundation</span>
+                      <span class="meta-tag meta-tag--neutral">Summit</span>
+                    </div>
+                  </div>
+                  <div class="talk-actions">
+                    <a
+                      href="https://ossna2020.sched.com/speaker/sandip_kamat.215ases0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="chip-btn"
+                      id="talk-link-2020-linux"
+                    >
+                      <span>Session</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </li>
+
+              <li class="talk-item" data-category="demos">
+                <div class="talk-row">
+                  <span class="talk-year">2014</span>
+                  <div class="talk-main">
+                    <h3 class="talk-title">
+                      <a href="https://www.youtube.com/watch?v=dPv3Z4ZhCQ4" target="_blank" rel="noopener noreferrer">
+                        What&rsquo;s New in Firefox OS
+                      </a>
+                    </h3>
+                    <div class="talk-venue">
+                      <span>Mozilla</span>
+                      <span class="meta-tag meta-tag--secondary">Demo</span>
+                    </div>
+                  </div>
+                  <div class="talk-actions">
+                    <button
+                      type="button"
+                      class="chip-btn"
+                      id="talk-play-2014-firefoxos"
+                      data-video-id="dPv3Z4ZhCQ4"
+                      data-video-title="What's New in Firefox OS (2014, Mozilla)"
+                      data-video-url="https://www.youtube.com/watch?v=dPv3Z4ZhCQ4"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5.14v14l11-7-11-7z"/>
+                      </svg>
+                      <span>Watch</span>
+                    </button>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — Interviews -->
+    <section class="section" id="interviews" aria-labelledby="interviews-heading">
+      <div class="container">
+        <div class="section-grid">
+          <div class="section-label">
+            <span class="section-index">04 / CONVERSATIONS</span>
+            <h2 class="section-title" id="interviews-heading">Interviews</h2>
+            <p class="section-desc">Television and featured conversations on career journeys and India&rsquo;s digital future.</p>
+          </div>
+
+          <div class="section-content reveal">
+            <div class="interviews-grid">
+              <article class="interview-card">
+                <div class="interview-media">
+                  <button
+                    type="button"
+                    class="video-thumb-btn"
+                    id="play-interview-sahyadri"
+                    data-video-id="PUHKUTkOAcM"
+                    data-video-title="TV Interview about Career Journey (2023, DD Sahyadri, Marathi)"
+                    data-video-url="https://www.youtube.com/watch?v=PUHKUTkOAcM"
+                    aria-label="Play DD Sahyadri TV Interview"
+                  >
+                    <img
+                      src="https://i.ytimg.com/vi/PUHKUTkOAcM/hqdefault.jpg"
+                      alt="Thumbnail for DD Sahyadri TV interview with Sandip Kamat"
+                      loading="lazy"
+                    />
+                    <span class="video-thumb-scrim">
+                      <span class="play-badge" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M8 5.14v14l11-7-11-7z"/>
+                        </svg>
+                      </span>
+                    </span>
+                    <span class="video-duration-pill">DD Sahyadri &middot; Marathi</span>
+                  </button>
+                </div>
+
+                <div class="interview-body">
+                  <div class="writing-meta">
+                    <span class="meta-tag">TV Interview</span>
+                    <span>2023</span>
+                  </div>
+                  <h3 class="interview-title">TV Interview About Career Journey</h3>
+                  <p class="interview-desc">
+                    Broadcast conversation on DD Sahyadri (Marathi) reflecting on engineering roots,
+                    global tech leadership, and personal lessons along the way.
+                  </p>
+                  <div class="interview-footer">
+                    <button
+                      type="button"
+                      class="text-action"
+                      id="watch-interview-sahyadri"
+                      data-video-id="PUHKUTkOAcM"
+                      data-video-title="TV Interview about Career Journey (2023, DD Sahyadri, Marathi)"
+                      data-video-url="https://www.youtube.com/watch?v=PUHKUTkOAcM"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5.14v14l11-7-11-7z"/>
+                      </svg>
+                      <span>Watch interview</span>
+                    </button>
+                    <a
+                      href="https://www.youtube.com/watch?v=PUHKUTkOAcM"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="arrow-circle"
+                      aria-label="Open DD Sahyadri interview on YouTube"
+                      id="ext-interview-sahyadri"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="interview-card">
+                <div class="interview-media">
+                  <button
+                    type="button"
+                    class="video-thumb-btn"
+                    id="play-interview-seap"
+                    data-video-id="EZ5QRjlGgDA"
+                    data-video-title="India's Opportunities in the Digital Age (2023, SEAP)"
+                    data-video-url="https://youtu.be/EZ5QRjlGgDA?si=lHIskllAtgQp27pN"
+                    aria-label="Play SEAP Interview: India's Opportunities in the Digital Age"
+                  >
+                    <img
+                      src="https://i.ytimg.com/vi/EZ5QRjlGgDA/hqdefault.jpg"
+                      alt="Thumbnail for SEAP interview: India's opportunities in the Digital age"
+                      loading="lazy"
+                    />
+                    <span class="video-thumb-scrim">
+                      <span class="play-badge" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                          <path d="M8 5.14v14l11-7-11-7z"/>
+                        </svg>
+                      </span>
+                    </span>
+                    <span class="video-duration-pill">SEAP &middot; 2023</span>
+                  </button>
+                </div>
+
+                <div class="interview-body">
+                  <div class="writing-meta">
+                    <span class="meta-tag meta-tag--secondary">Interview</span>
+                    <span>2023 &middot; SEAP</span>
+                  </div>
+                  <h3 class="interview-title">India&rsquo;s Opportunities in the Digital Age</h3>
+                  <p class="interview-desc">
+                    A discussion hosted by SEAP on digital transformation, talent, and the global
+                    opportunities shaping India&rsquo;s next decade.
+                  </p>
+                  <div class="interview-footer">
+                    <button
+                      type="button"
+                      class="text-action"
+                      id="watch-interview-seap"
+                      data-video-id="EZ5QRjlGgDA"
+                      data-video-title="India's Opportunities in the Digital Age (2023, SEAP)"
+                      data-video-url="https://youtu.be/EZ5QRjlGgDA?si=lHIskllAtgQp27pN"
+                    >
+                      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5.14v14l11-7-11-7z"/>
+                      </svg>
+                      <span>Watch interview</span>
+                    </button>
+                    <a
+                      href="https://youtu.be/EZ5QRjlGgDA?si=lHIskllAtgQp27pN"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="arrow-circle"
+                      aria-label="Open SEAP interview on YouTube"
+                      id="ext-interview-seap"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M7 17 17 7M7 7h10v10"/>
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — Contact -->
+    <section class="section contact-band" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <span class="section-index">05 / CONNECT</span>
+            <h2 class="contact-heading" id="contact-heading">Stay in touch.</h2>
+            <p class="contact-copy">
+              Follow ongoing commentary on technology, products, and culture on X, connect
+              professionally on LinkedIn, or read new columns on Medium.
+            </p>
+          </div>
+
+          <div class="connect-links">
+            <a
+              href="https://x.com/sankam"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="connect-item"
+              id="contact-x"
+            >
+              <span class="connect-left">
+                <span class="connect-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                </span>
+                <span>
+                  <span class="connect-name">Follow on X</span>
+                  <span class="connect-handle">@sankam</span>
+                </span>
+              </span>
+              <span class="connect-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/sandip"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="connect-item"
+              id="contact-linkedin"
+            >
+              <span class="connect-left">
+                <span class="connect-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </span>
+                <span>
+                  <span class="connect-name">Connect on LinkedIn</span>
+                  <span class="connect-handle">linkedin.com/in/sandip</span>
+                </span>
+              </span>
+              <span class="connect-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </a>
+
+            <a
+              href="https://sankam.medium.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="connect-item"
+              id="contact-medium"
+            >
+              <span class="connect-left">
+                <span class="connect-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
+                  </svg>
+                </span>
+                <span>
+                  <span class="connect-name">Read on Medium</span>
+                  <span class="connect-handle">sankam.medium.com</span>
+                </span>
+              </span>
+              <span class="connect-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin: 0;">&copy; <span id="footer-year">2026</span> Sandip Kamat. All rights reserved.</p>
+      <div class="footer-right">
+        <span>Technology &middot; Products &middot; Culture</span>
+        <a href="#top" class="back-to-top" id="back-to-top">
+          <span>Back to top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Video Lightbox Modal -->
+  <div
+    class="video-modal"
+    id="video-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="video-modal-title"
+    aria-hidden="true"
+  >
+    <div class="video-modal-dialog">
+      <div class="video-modal-header">
+        <h3 class="video-modal-title" id="video-modal-title">Video Player</h3>
+        <div class="video-modal-actions">
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="chip-btn"
+            id="video-modal-external"
+          >
+            <span>Open on YouTube</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </a>
+          <button
+            type="button"
+            class="icon-btn"
+            id="video-modal-close"
+            aria-label="Close video player"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="video-modal-frame" id="video-modal-frame"></div>
     </div>
   </div>
 
-  <footer>
-    <p>© 2025 Sandip Kamat. All rights reserved.</p>
-  </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>

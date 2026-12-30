@@ -276,9 +276,9 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 42%;
-  transform: scale(1.02);
-  filter: saturate(0.95) contrast(1.04);
+  object-position: center 48%;
+  transform: scale(1.01);
+  filter: saturate(1.02) contrast(1.03);
 }
 
 .hero-backdrop::after {
@@ -286,8 +286,8 @@ button {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(10, 14, 19, 0.52) 0%, rgba(10, 14, 19, 0.18) 38%, rgba(10, 12, 15, 0.84) 100%),
-    linear-gradient(90deg, rgba(10, 14, 19, 0.62) 0%, rgba(10, 14, 19, 0.24) 55%, rgba(10, 14, 19, 0.1) 100%);
+    linear-gradient(180deg, rgba(10, 18, 28, 0.54) 0%, rgba(10, 18, 28, 0.22) 26%, rgba(10, 18, 28, 0.34) 58%, rgba(10, 15, 22, 0.86) 100%),
+    linear-gradient(90deg, rgba(10, 18, 28, 0.62) 0%, rgba(10, 18, 28, 0.34) 48%, rgba(10, 18, 28, 0.08) 100%);
 }
 
 .hero-inner {
@@ -312,7 +312,8 @@ button {
   font-weight: 500;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(245, 242, 235, 0.78);
+  color: rgba(245, 242, 235, 0.9);
+  text-shadow: 0 1px 12px rgba(8, 14, 22, 0.45);
   margin: 0 0 1.25rem;
 }
 
@@ -324,6 +325,7 @@ button {
   letter-spacing: -0.028em;
   margin: 0 0 1.25rem;
   color: var(--white);
+  text-shadow: 0 2px 24px rgba(8, 14, 22, 0.42);
 }
 
 .hero-motto {
@@ -333,7 +335,8 @@ button {
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: -0.01em;
-  color: rgba(245, 242, 235, 0.88);
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 2px 18px rgba(8, 14, 22, 0.45);
   margin: 0;
 }
 
@@ -353,8 +356,8 @@ button {
 }
 
 .hero-portrait {
-  width: 72px;
-  height: 88px;
+  width: 96px;
+  height: 116px;
   flex-shrink: 0;
   overflow: hidden;
   border: 1px solid rgba(245, 242, 235, 0.28);
@@ -1291,8 +1294,8 @@ button {
   }
 
   .hero-portrait {
-    width: 60px;
-    height: 74px;
+    width: 78px;
+    height: 94px;
   }
 
   .ledger-row {

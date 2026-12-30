@@ -356,8 +356,8 @@ button {
 }
 
 .hero-portrait {
-  width: 72px;
-  height: 88px;
+  width: 96px;
+  height: 116px;
   flex-shrink: 0;
   overflow: hidden;
   border: 1px solid rgba(245, 242, 235, 0.28);
@@ -1294,8 +1294,8 @@ button {
   }
 
   .hero-portrait {
-    width: 60px;
-    height: 74px;
+    width: 78px;
+    height: 94px;
   }
 
   .ledger-row {
